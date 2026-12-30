@@ -31,6 +31,7 @@
 ## 📦 Bonus Tools
 
 - [TinyPNG](https://tinypng.com) – Compress PNG and JPG images.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) – Combine two photos into a free browser-local branded PNG board; separate AI video generation is paid.
 - [Regex101](https://regex101.com) – Build and test regular expressions.
 - [Remove.bg](https://remove.bg) – Automatically remove image backgrounds.
 
