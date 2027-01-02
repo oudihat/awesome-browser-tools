@@ -24,6 +24,7 @@
 
 ## 📚 Digital Tools & Guides
 
+- [Eat the Earth Guide](https://www.eattheearthguide.fyi/) – Free English/Chinese fan guide with a browser-based utensil unlock calculator and a locally saved cake-flavor checklist.
 - [LCFFH](https://lcffh.com) – Mobile-friendly hub for **how-to guides**, top digital tools, productivity tips, and affiliate content.
 
 ---
